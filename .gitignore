@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env*
+input.txt
+output.txt
+agent_history.json
+rl_progress.json
+checkpoints/
+reports/
+*_training.csv
+*_validation.csv
+evaluation_report.json
+weights_*.json
+book_candidate.json
+*.zip
